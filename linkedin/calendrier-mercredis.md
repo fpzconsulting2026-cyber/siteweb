@@ -1,0 +1,139 @@
+# Calendrier éditorial LinkedIn — publication chaque mercredi
+
+Auteur : Florian Penez, SDR Senior · Closer · Setter BtoB (FPZ Consulting).
+Cibles : Head of SDR, CRO, Head of Revenue, Growth Manager.
+Positionnement : accélérer des machines commerciales existantes dans des secteurs déjà itérés (pas de défrichage).
+Ancrages : automobile, sport, innovation. Style calé sur les posts de référence (voir posts-toussaint-2026.md, V2).
+
+## Règles de fond
+- Uniquement des chiffres réels (dialer, site) — recalculés avant publication.
+- Un verbatim réel par post. Les répliques proposées par Claude sont marquées [À VALIDER].
+- Une seule idée par post, lignes courtes, question finale, lien en 1er commentaire.
+
+## Veille concurrence — protocole hebdo (mardi)
+LinkedIn n'est pas lisible depuis la session cloud (domaine bloqué, contenu derrière login).
+Donc chaque mardi, Florian colle les 2-3 derniers posts de :
+- Nicolas Prod'homme — https://www.linkedin.com/in/nicolas-prod-homme-%E2%98%8E%EF%B8%8F-sdr/
+- Mélodie Lemonnier — https://www.linkedin.com/in/m%C3%A9lodie-lemonnier-3a617b341/
+- tout autre profil repéré dans la semaine
+
+Grille d'analyse remplie pour chaque post :
+| Auteur | Date | Accroche (type) | Format | Verbatim clé | CTA | Réactions / commentaires visibles | Angle à reprendre / à éviter |
+|---|---|---|---|---|---|---|---|
+
+## Planning
+| Mercredi | Post | Statut |
+|---|---|---|
+| 28/10 (ou jeu. 29/10) | V2-1 Halloween + capture dashboard | Prêt — cauchemars à valider |
+| 04/11 | V2-2 « Vous savez qu'on est en vacances ? » (version rentrée ci-dessous) | Verbatim à valider |
+| 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — accroche férié | Prêt |
+| 18/11 | M4 « L'arrêt au stand » | Prêt |
+| 25/11 | M5 « Le pipe de janvier se joue cette semaine » | Prêt |
+| 02/12 | M6 « L'IA ne passe pas mes appels » | Outils à préciser |
+
+---
+
+## 04/11 — V2-2, version rentrée
+Remplacer l'ouverture par :
+« La semaine dernière, en pleine Toussaint, j'appelais des décideurs.
+Exprès. »
+Le reste du post V2-2 inchangé (chiffres : 189 appels, 53 décrochés, 28 %).
+
+## 11/11 — V2-3, accroche férié
+Remplacer les 2 premières lignes par :
+« Aujourd'hui, c'est férié.
+Et un jour férié peut faire dire n'importe quoi à un dashboard. »
+Puis enchaîner sur : « Semaine A : 661 appels → 146 décrochés → 7 RDV… » (texte V2-3 inchangé).
+Note : un post publié un jour férié touche souvent moins de monde ; option = le programmer mardi 10/11 à 8h.
+
+---
+
+## 18/11 — M4 « L'arrêt au stand »
+
+Une machine commerciale qui cale.
+Première réaction : « On recrute 2 SDR. »
+Deuxième : « On change d'outil. »
+
+En sport auto, quand une voiture rapide perd des places, on ne change pas le moteur en pleine saison.
+On regarde l'arrêt au stand.
+
+4 réglages. Pas plus.
+
+1 : La liste.
+Un fichier ICP pas retravaillé depuis 6 mois, ce sont des pneus usés.
+
+2 : Les 30 premières secondes.
+Si l'ouverture parle de toi, le décideur raccroche.
+Elle doit parler de son problème. Avec ses mots.
+
+3 : Les objections.
+« Envoyez-moi un mail », ce n'est pas une objection. C'est un test.
+Ton équipe a-t-elle une réponse écrite, testée, mesurée ?
+
+4 : Les créneaux.
+Même cible, même script : mon taux de décroché a varié de 22 % à 33 % selon les semaines.
+Le timing est un réglage. Pas un détail.
+
+Mon taf, ce n'est pas d'ouvrir des marchés à l'aveugle.
+C'est d'arriver sur une machine qui roule déjà et de lui faire gagner des tours.
+
+Head of SDR, CRO : lequel de ces 4 réglages n'avez-vous pas touché depuis 3 mois ? 🏁
+
+---
+
+## 25/11 — M5 « Le pipe de janvier se joue cette semaine »
+
+Vendredi, c'est Black Friday.
+Tout le monde parle de promos.
+
+Moi, je pense à janvier.
+
+En sport, on dit que la saison se gagne à l'intersaison.
+En prospection, c'est pareil.
+
+Les RDV qui rempliront ton agenda de janvier, ils se posent maintenant.
+Pas le 5 janvier, quand toute l'équipe revient en même temps et que tout le monde appelle les mêmes décideurs.
+
+Ce que je vois trop souvent fin novembre :
+→ « On relance la prospection à la rentrée. »
+→ « Les décideurs sont sous l'eau, on verra en janvier. »
+→ « Le budget 2027 n'est pas validé, inutile d'appeler. »
+
+Résultat : un pipe vide en janvier, et un premier trimestre qui démarre en retard.
+
+[À VALIDER — ajouter ici un chiffre réel de Florian sur novembre/décembre si disponible]
+
+Un pilote ne découvre pas le circuit le jour de la course.
+Il l'a déjà fait 100 fois en simulateur.
+
+Head of SDR, CRO : votre pipe de janvier, il est déjà en construction, ou il attend la rentrée ? ⏱️
+
+---
+
+## 02/12 — M6 « L'IA ne passe pas mes appels »
+
+L'IA ne passe pas mes appels.
+Elle me fait gagner les 30 premières secondes.
+
+Tout le monde parle d'IA en prospection.
+Agents automatiques, emails générés à la chaîne, voix synthétiques.
+
+Moi, je l'utilise à un seul endroit : avant de décrocher.
+
+[À VALIDER — remplacer par les vrais outils et usages de Florian :]
+→ Résumer l'actu du compte en 20 secondes
+→ Préparer 2 angles d'accroche selon le persona
+→ Rédiger le compte rendu dans le CRM juste après l'appel
+
+Ce qu'elle ne fait pas :
+→ Sentir l'hésitation dans une voix
+→ Rebondir sur un « pourquoi vous m'appelez, moi ? »
+→ Donner envie à une assistante de passer l'appel
+
+Un bon copilote ne prend pas le volant.
+Il annonce le virage avant que tu y sois.
+
+L'innovation en sales, ce n'est pas remplacer l'appel.
+C'est arriver mieux préparé que le décideur ne s'y attend.
+
+Et vous, l'IA dans votre équipe SDR : copilote, ou pilote automatique ? 🤖
