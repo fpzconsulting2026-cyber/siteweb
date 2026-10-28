@@ -18,8 +18,8 @@ Historique publié sur le site (dialers Aircall / SkipCall) :
 - 25–31 mai : 710 appels · 237 connectés (33,4 %) · 23 RDV (9,7 % des connectés).
 - 27 avr.–1er mai : 661 appels · 146 connectés (22,1 %) · 7 RDV (4,8 % des connectés). Le 1er mai 2026 tombait un vendredi.
 
-## Sources concurrentes — NON ANALYSÉES
-linkedin.com et lnkd.in bloqués dans l'environnement ; recherches web sans résultat exploitable.
+## Sources concurrentes
+linkedin.com et lnkd.in bloqués dans l'environnement. Analyse V2 faite sur les 3 textes collés par Florian (auteurs non attribués individuellement).
 - https://lnkd.in/p/ettqw8Ra
 - Nicolas Prod'homme : https://www.linkedin.com/in/nicolas-prod-homme-%E2%98%8E%EF%B8%8F-sdr/
 - Mélodie Lemonnier : https://www.linkedin.com/in/m%C3%A9lodie-lemonnier-3a617b341/
@@ -129,3 +129,114 @@ Bonne ou mauvaise semaine ? Je vous dirai dans 4 semaines.
 - [ ] Confirmer la période exacte de la capture (jours couverts).
 - [ ] Lister les secteurs déjà itérés (pour personnaliser le post 2).
 - [ ] Choisir l'ordre de publication et le visuel des posts 2 et 3.
+
+---
+
+# V2 — Itération sur le style des posts concurrents (28/10/2026)
+
+## Mécaniques observées dans les 3 posts de référence
+| Post de référence | Accroche | Structure | Ressort | Fin |
+|---|---|---|---|---|
+| Halloween « top 3 cauchemars » | Calendrier (Halloween) | Liste 1-2-3 en escalade, le n°3 = le pire | Verbatims entre guillemets, autodérision | Question ouverte + emojis signature |
+| « Je dérange des inconnus » | Aveu assumé | Une scène récurrente → la réponse exacte → l'effet → la leçon | Verbatim de sa propre réplique, posture | Question + CTA « site en 1er commentaire » |
+| « SDR pas cher » | Contre-pied | Affirmation → liste de flèches → « Si tu recrutes / si tu vends » | Lignes très courtes, tutoiement | Antithèse finale |
+
+Points communs : phrases courtes, un verbatim réel, une seule idée, pas de jargon, la preuve par le terrain.
+Différenciation Florian : chiffres bruts de dialer + ancrage auto/sport + angle « accélérer une machine qui roule déjà ».
+
+## Calendrier proposé
+- Jeu. 29/10 : Post V2-1 (Halloween tombe le samedi 31/10/2026).
+- Lun. 02/11 (reprise) : Post V2-2.
+- Semaine du 09/11 : Post V2-3.
+
+## POST V2-1 — Halloween (avec la capture du dashboard)
+
+Halloween tombe samedi.
+Alors voilà mon top 3 des trucs qui me glacent le sang quand j'arrive sur une machine commerciale qui tourne déjà. 🎃
+
+1 : « On a déjà appelé tout le fichier. »
+Tout le fichier. En une seule passe. Un mardi à 14h.
+Petit frisson.
+
+2 : Le dashboard qui n'a qu'une colonne : le nombre d'appels.
+C'est piloter avec le compte-tours seulement.
+Tu sais que le moteur tourne. Tu ne sais pas si tu avances.
+
+3 : Le pire. L'horreur absolue :
+« Notre produit se vend tout seul, il nous faut juste des RDV. »
+Aucun discours écrit. Aucune objection documentée. Aucun retour entre SDR et AE.
+
+Là, je dors avec la lumière allumée.
+
+Ce qui ne me fait pas peur, en revanche : la Toussaint.
+Cette semaine, pendant que tout le monde attend le 2 novembre :
+189 appels. 53 décideurs en ligne. 6 RDV.
+
+Et vous, Head of SDR, CRO : c'est quoi la phrase qui vous fait le plus flipper en comité commercial ? 👻
+
+## POST V2-2 — « Vous savez qu'on est en vacances ? »
+
+J'appelle des décideurs pendant les vacances scolaires.
+Exprès.
+
+Il y a une phrase que j'entends à chaque période de vacances :
+« Vous savez qu'on est en pleines vacances, là ? »
+
+Ma réponse, toujours la même, avec le sourire dans la voix :
+[VERBATIM À REMPLACER PAR TA VRAIE RÉPLIQUE — proposition :]
+« Justement. C'est la seule semaine où votre agenda n'est pas bloqué par des réunions. Je vous prends 30 secondes, et si ce n'est pas le moment, on cale un créneau à la rentrée. »
+
+Et là, souvent, la personne rigole. Et la conversation démarre.
+
+Beaucoup d'équipes lèvent le pied pendant les vacances.
+Par peur de déranger. Par habitude. Parce que « ça ne décroche pas ».
+
+Mes chiffres de cette semaine, en pleine Toussaint :
+189 appels, 53 décrochés. 28 %.
+
+En sport auto, quand les autres rentrent au stand, c'est souvent là que la course se joue.
+
+Mon taf, ce n'est pas d'ouvrir des marchés à l'aveugle.
+C'est d'arriver sur une machine qui roule déjà et de lui faire gagner des tours.
+Même — surtout — quand le marché lève le pied.
+
+Vous, vous coupez les appels pendant les vacances, ou vous accélérez ?
+
+Mon site et mon agenda sont en 1er commentaire.
+
+## POST V2-3 — « Un taux de décroché à 33 %, ça ne prouve rien »
+
+Un SDR qui affiche 33 % de taux de décroché, ça ne prouve rien.
+Un SDR à 22 %, non plus.
+
+Les deux, c'est moi.
+Même méthode. Même dialer. Deux semaines différentes.
+
+Semaine A : 661 appels → 146 décrochés → 7 RDV.
+Semaine B : 710 appels → 237 décrochés → 23 RDV.
+
+Volume quasi identique.
+Résultat : plus du triple.
+
+La différence ?
+La semaine A avait un jour férié (le 1er mai).
+
+Si tu m'avais jugé sur la semaine A, tu aurais coupé la mission.
+Sur la semaine B, tu aurais doublé le budget.
+Dans les deux cas, tu aurais eu tort.
+
+Un dashboard, ça se lit comme une télémétrie :
+→ Sur 4 semaines glissantes, pas sur 5 jours
+→ Avec le contexte annoté : fériés, vacances, fin de trimestre
+→ En séparant le taux de décroché (ciblage, timing) du taux de RDV (discours)
+
+Si tu recrutes un SDR : ne demande pas son meilleur dashboard. Demande ses 4 dernières semaines.
+Si tu pilotes une équipe : arrête de célébrer ou de sanctionner une semaine seule.
+
+Un chiffre, c'est une photo.
+Une tendance, c'est un chrono.
+
+## Points ouverts V2
+- [ ] Remplacer le verbatim du post V2-2 par la vraie réplique de Florian.
+- [ ] Valider les 3 « cauchemars » du post V2-1 (vécus réellement ?).
+- [ ] Confirmer la période exacte de la capture.
