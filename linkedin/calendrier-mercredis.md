@@ -25,7 +25,7 @@ Grille d'analyse remplie pour chaque post :
 | Mercredi | Post | Statut |
 |---|---|---|
 | 28/10 (ou jeu. 29/10) | V2-1 Halloween + capture dashboard | Prêt — cauchemars à valider |
-| 04/11 | V2-2 « Vous savez qu'on est en vacances ? » (version rentrée ci-dessous) | Verbatim à valider |
+| 04/11 | V2-2 « Vous savez qu'on est en vacances ? » — VERSION FINALE ci-dessous (03/11) | Verbatim + chiffres semaine complète à valider |
 | 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — accroche férié | Prêt |
 | 18/11 | M4 « L'arrêt au stand » | Prêt |
 | 25/11 | M5 « Le pipe de janvier se joue cette semaine » | Prêt |
@@ -137,3 +137,50 @@ L'innovation en sales, ce n'est pas remplacer l'appel.
 C'est arriver mieux préparé que le décideur ne s'y attend.
 
 Et vous, l'IA dans votre équipe SDR : copilote, ou pilote automatique ? 🤖
+
+---
+
+## 04/11 — VERSION FINALE (préparée le mar. 03/11/2026)
+
+Veille du 03/11 : aucune publication récente de Nicolas Prod'homme ni de Mélodie Lemonnier trouvée par recherche web (LinkedIn non accessible). Rien d'inventé : coller leurs posts pour la veille de la semaine prochaine.
+
+Faits vérifiés : rentrée scolaire lundi 02/11/2026 (Toussaint 17/10 → 02/11, zones A/B/C).
+Chiffres : capture dashboard du mer. 28/10 (filtre « Cette semaine ») = 189 appels, 53 connectés (28,0 %), 6 RDV.
+⚠️ Si Florian dispose des totaux de la semaine complète (26–30/10), les remplacer ; sinon garder la formulation « mercredi dernier ».
+
+---
+
+La semaine dernière, en pleine Toussaint, j'appelais des décideurs.
+Exprès.
+
+Il y a une phrase que j'entends à chaque période de vacances :
+« Vous savez qu'on est en pleines vacances, là ? »
+
+Ma réponse, toujours la même, avec le sourire dans la voix :
+[À VALIDER — remplacer par ta vraie réplique]
+« Justement. C'est la seule semaine où votre agenda n'est pas bloqué par des réunions. Je vous prends 30 secondes, et si ce n'est pas le moment, on cale un créneau à la rentrée. »
+
+Et là, souvent, la personne rigole. Et la conversation démarre.
+
+Beaucoup d'équipes lèvent le pied pendant les vacances.
+Par peur de déranger. Par habitude. Parce que « ça ne décroche pas ».
+
+Mercredi dernier, mon dashboard affichait :
+189 appels. 53 décideurs en ligne. 6 RDV.
+28 % de décroché, en pleine Toussaint.
+
+En sport auto, quand les autres rentrent au stand, c'est souvent là que la course se joue.
+
+Aujourd'hui, tout le monde est rentré.
+Les agendas se remplissent à nouveau de réunions.
+Et les 6 RDV de la semaine dernière, eux, sont déjà calés.
+
+Mon taf, ce n'est pas d'ouvrir des marchés à l'aveugle.
+C'est d'arriver sur une machine qui roule déjà et de lui faire gagner des tours.
+Même — surtout — quand le marché lève le pied.
+
+Vous, pendant les vacances : vous coupez les appels, ou vous accélérez ?
+
+Mon site et mon agenda sont en 1er commentaire.
+
+[1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
