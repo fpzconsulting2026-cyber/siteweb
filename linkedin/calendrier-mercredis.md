@@ -26,7 +26,7 @@ Grille d'analyse remplie pour chaque post :
 |---|---|---|
 | 28/10 (ou jeu. 29/10) | V2-1 Halloween + capture dashboard | Prêt — cauchemars à valider |
 | 04/11 | V2-2 « Vous savez qu'on est en vacances ? » — VERSION FINALE ci-dessous (03/11) | Verbatim + chiffres semaine complète à valider |
-| 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — accroche férié | Prêt |
+| 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — VERSION FINALE ci-dessous (10/11) | Prêt — option programmation mar. 10/11 |
 | 18/11 | M4 « L'arrêt au stand » | Prêt |
 | 25/11 | M5 « Le pipe de janvier se joue cette semaine » | Prêt |
 | 02/12 | M6 « L'IA ne passe pas mes appels » | Outils à préciser |
@@ -182,5 +182,57 @@ Même — surtout — quand le marché lève le pied.
 Vous, pendant les vacances : vous coupez les appels, ou vous accélérez ?
 
 Mon site et mon agenda sont en 1er commentaire.
+
+[1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
+
+---
+
+## 11/11 — VERSION FINALE (préparée le mar. 10/11/2026)
+
+Veille du 10/11 : toujours aucun post récent de Nicolas Prod'homme ni de Mélodie Lemonnier trouvé par recherche web (LinkedIn inaccessible). Rien d'inventé.
+
+Faits vérifiés : mer. 11/11/2026 = férié (Armistice). Le 1er mai 2026 tombait un vendredi.
+Chiffres (tableau publié sur le site, dialers Aircall/SkipCall) :
+- 27 avr.–1er mai : 661 appels, 146 décrochés (22,1 %), 7 RDV.
+- 25–31 mai : 710 appels, 237 décrochés (33,4 %), 23 RDV.
+Recalcul : 146/661 = 22,09 % ; 237/710 = 33,38 % ; 23/7 = 3,3 ; 710/661 = +7,4 %.
+Prudence : le férié est un facteur, pas une cause démontrée à 100 % → formulation « entre autres ».
+
+---
+
+Aujourd'hui, c'est férié.
+Et un jour férié peut faire dire n'importe quoi à un dashboard.
+
+Un SDR qui affiche 33 % de taux de décroché, ça ne prouve rien.
+Un SDR à 22 %, non plus.
+
+Les deux, c'est moi.
+Même méthode. Même dialer. Deux semaines différentes.
+
+Semaine A : 661 appels → 146 décrochés → 7 RDV.
+Semaine B : 710 appels → 237 décrochés → 23 RDV.
+
+Volume quasi identique.
+Résultat : plus du triple.
+
+La différence ?
+La semaine A avait, entre autres, un jour férié : le 1er mai.
+
+Si tu m'avais jugé sur la semaine A, tu aurais coupé la mission.
+Sur la semaine B, tu aurais doublé le budget.
+Dans les deux cas, tu aurais eu tort.
+
+Un dashboard, ça se lit comme une télémétrie :
+→ Sur 4 semaines glissantes, pas sur 5 jours
+→ Avec le contexte annoté : fériés, vacances, fin de trimestre
+→ En séparant le taux de décroché (ciblage, timing) du taux de RDV (discours)
+
+Si tu recrutes un SDR : ne demande pas son meilleur dashboard. Demande ses 4 dernières semaines.
+Si tu pilotes une équipe : arrête de célébrer ou de sanctionner une semaine seule.
+
+Un chiffre, c'est une photo.
+Une tendance, c'est un chrono. ⏱️
+
+Head of SDR, CRO : vous lisez vos chiffres à la semaine, ou sur 4 semaines ?
 
 [1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
