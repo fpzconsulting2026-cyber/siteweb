@@ -27,7 +27,7 @@ Grille d'analyse remplie pour chaque post :
 | 28/10 (ou jeu. 29/10) | V2-1 Halloween + capture dashboard | Prêt — cauchemars à valider |
 | 04/11 | V2-2 « Vous savez qu'on est en vacances ? » — VERSION FINALE ci-dessous (03/11) | Verbatim + chiffres semaine complète à valider |
 | 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — VERSION FINALE ci-dessous (10/11) | Prêt — option programmation mar. 10/11 |
-| 18/11 | M4 « L'arrêt au stand » | Prêt |
+| 18/11 | M4 « L'arrêt au stand » — VERSION FINALE ci-dessous (17/11) | Prêt |
 | 25/11 | M5 « Le pipe de janvier se joue cette semaine » | Prêt |
 | 02/12 | M6 « L'IA ne passe pas mes appels » | Outils à préciser |
 
@@ -234,5 +234,50 @@ Un chiffre, c'est une photo.
 Une tendance, c'est un chrono. ⏱️
 
 Head of SDR, CRO : vous lisez vos chiffres à la semaine, ou sur 4 semaines ?
+
+[1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
+
+---
+
+## 18/11 — VERSION FINALE (préparée le mar. 17/11/2026)
+
+Veille du 17/11 : aucun post de Nicolas Prod'homme ni de Mélodie Lemonnier trouvé par recherche web (3e semaine consécutive ; LinkedIn inaccessible). Rien d'inventé.
+Chiffre utilisé : taux de décroché 22,1 % (27 avr.–1er mai) et 33,4 % (25–31 mai), tableau publié sur le site → arrondis 22 % / 33 %.
+Ajustement vs brouillon : « selon les semaines » conservé (pas de causalité affirmée) ; fin calée sur la fin d'année (fait daté : il reste 6 semaines avant le 31/12 à partir du 18/11).
+
+---
+
+Une machine commerciale qui cale.
+Première réaction : « On recrute 2 SDR. »
+Deuxième : « On change d'outil. »
+
+En sport auto, quand une voiture rapide perd des places, on ne change pas le moteur en pleine saison.
+On regarde l'arrêt au stand.
+
+4 réglages. Pas plus.
+
+1 : La liste.
+Un fichier ICP pas retravaillé depuis 6 mois, ce sont des pneus usés.
+
+2 : Les 30 premières secondes.
+Si l'ouverture parle de toi, le décideur raccroche.
+Elle doit parler de son problème. Avec ses mots.
+
+3 : Les objections.
+« Envoyez-moi un mail », ce n'est pas une objection. C'est un test.
+Ton équipe a-t-elle une réponse écrite, testée, mesurée ?
+
+4 : Les créneaux.
+Même cible, même script : mon taux de décroché a varié de 22 % à 33 % selon les semaines.
+Le timing est un réglage. Pas un détail.
+
+Il reste 6 semaines avant la fin de l'année.
+Pas le temps de reconstruire la voiture.
+Largement le temps de régler l'arrêt au stand.
+
+Mon taf, ce n'est pas d'ouvrir des marchés à l'aveugle.
+C'est d'arriver sur une machine qui roule déjà et de lui faire gagner des tours.
+
+Head of SDR, CRO : lequel de ces 4 réglages n'avez-vous pas touché depuis 3 mois ? 🏁
 
 [1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
