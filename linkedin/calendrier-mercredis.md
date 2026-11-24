@@ -28,7 +28,7 @@ Grille d'analyse remplie pour chaque post :
 | 04/11 | V2-2 « Vous savez qu'on est en vacances ? » — VERSION FINALE ci-dessous (03/11) | Verbatim + chiffres semaine complète à valider |
 | 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — VERSION FINALE ci-dessous (10/11) | Prêt — option programmation mar. 10/11 |
 | 18/11 | M4 « L'arrêt au stand » — VERSION FINALE ci-dessous (17/11) | Prêt |
-| 25/11 | M5 « Le pipe de janvier se joue cette semaine » | Prêt |
+| 25/11 | M5 « Le pipe de janvier se joue cette semaine » — VERSION FINALE ci-dessous (24/11) | Prêt (sans chiffre nov.) |
 | 02/12 | M6 « L'IA ne passe pas mes appels » | Outils à préciser |
 
 ---
@@ -279,5 +279,44 @@ Mon taf, ce n'est pas d'ouvrir des marchés à l'aveugle.
 C'est d'arriver sur une machine qui roule déjà et de lui faire gagner des tours.
 
 Head of SDR, CRO : lequel de ces 4 réglages n'avez-vous pas touché depuis 3 mois ? 🏁
+
+[1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
+
+---
+
+## 25/11 — VERSION FINALE (préparée le mar. 24/11/2026)
+
+Veille du 24/11 : 4e semaine sans post trouvé pour Nicolas Prod'homme / Mélodie Lemonnier (homonymes uniquement, LinkedIn inaccessible). Rien d'inventé.
+Faits vérifiés : Black Friday = vendredi 27/11/2026 (lendemain de Thanksgiving US, jeu. 26/11).
+Chiffre : aucun chiffre de novembre fourni par Florian → le placeholder a été retiré, aucun chiffre inventé. Si Florian en donne un d'ici demain, l'insérer avant « Un pilote ne découvre pas… ».
+Ajustement : « tout le monde appelle les mêmes décideurs » formulé comme une observation générale, sans statistique.
+
+---
+
+Vendredi, c'est Black Friday.
+Tout le monde parle de promos.
+
+Moi, je pense à janvier.
+
+En sport, on dit que la saison se gagne à l'intersaison.
+En prospection, c'est pareil.
+
+Les RDV qui rempliront ton agenda de janvier, ils se posent maintenant.
+Pas le 4 janvier, quand toutes les équipes reprennent en même temps et appellent les mêmes décideurs.
+
+Ce que j'entends trop souvent fin novembre :
+→ « On relance la prospection à la rentrée. »
+→ « Les décideurs sont sous l'eau, on verra en janvier. »
+→ « Le budget 2027 n'est pas validé, inutile d'appeler. »
+
+Résultat : un pipe vide en janvier, et un premier trimestre qui démarre en retard.
+
+Un pilote ne découvre pas le circuit le jour de la course.
+Il l'a déjà fait 100 fois en simulateur.
+
+Mon taf, c'est d'arriver sur une machine qui roule déjà et de lui faire gagner des tours.
+Fin novembre, c'est le meilleur moment pour régler la voiture.
+
+Head of SDR, CRO : votre pipe de janvier, il est déjà en construction, ou il attend la rentrée ? ⏱️
 
 [1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
