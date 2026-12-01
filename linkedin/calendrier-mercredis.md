@@ -29,7 +29,9 @@ Grille d'analyse remplie pour chaque post :
 | 11/11 (férié) | V2-3 « 33 %, ça ne prouve rien » — VERSION FINALE ci-dessous (10/11) | Prêt — option programmation mar. 10/11 |
 | 18/11 | M4 « L'arrêt au stand » — VERSION FINALE ci-dessous (17/11) | Prêt |
 | 25/11 | M5 « Le pipe de janvier se joue cette semaine » — VERSION FINALE ci-dessous (24/11) | Prêt (sans chiffre nov.) |
-| 02/12 | M6 « L'IA ne passe pas mes appels » | Outils à préciser |
+| 02/12 | M6 « L'IA ne passe pas mes appels » — VERSION FINALE ci-dessous (01/12) | Prêt (formulé sans outils précis) |
+| 09/12 | M7 « Le debrief d'après-course » (passation SDR → AE) | Prêt |
+| 16/12 | M8 « Le contrôle technique avant 2027 » | Prêt |
 
 ---
 
@@ -320,3 +322,123 @@ Fin novembre, c'est le meilleur moment pour régler la voiture.
 Head of SDR, CRO : votre pipe de janvier, il est déjà en construction, ou il attend la rentrée ? ⏱️
 
 [1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
+
+---
+
+## 02/12 — VERSION FINALE (préparée le mar. 01/12/2026)
+
+Veille du 01/12 : 5e semaine sans post trouvé pour Nicolas Prod'homme / Mélodie Lemonnier (homonymes uniquement). Rien d'inventé.
+Outils IA : Florian ne les a pas précisés → la liste n'affirme plus « j'utilise X », elle dit où l'IA a sa place « selon moi ». Aucun outil ni chiffre inventé. Si Florian donne ses vrais usages, les remettre à la 1re personne.
+
+---
+
+L'IA ne passe pas mes appels.
+Et elle ne les passera pas.
+
+Tout le monde parle d'IA en prospection.
+Agents automatiques, emails générés à la chaîne, voix synthétiques.
+
+Pour moi, sa place est ailleurs : avant de décrocher, et juste après avoir raccroché.
+
+Là où elle aide :
+→ Résumer l'actu d'un compte en quelques secondes
+→ Préparer 2 angles d'accroche selon le persona
+→ Rédiger le compte rendu dans le CRM après l'appel
+
+Là où elle ne remplace rien :
+→ Sentir l'hésitation dans une voix
+→ Rebondir sur un « pourquoi vous m'appelez, moi ? »
+→ Donner envie à une assistante de passer l'appel
+
+Un bon copilote ne prend pas le volant.
+Il annonce le virage avant que tu y sois.
+
+L'innovation en sales, ce n'est pas remplacer l'appel.
+C'est arriver mieux préparé que le décideur ne s'y attend.
+
+Et vous, l'IA dans votre équipe SDR : copilote, ou pilote automatique ? 🤖
+
+[1er commentaire : lien vers le site FPZ Consulting + lien de réservation]
+
+---
+
+## 09/12 — M7 « Le debrief d'après-course » (nouveau, rédigé le 01/12)
+
+Angle : la passation SDR → AE. Cible directe des Head of SDR et CRO. Aucun chiffre, aucun verbatim inventé.
+
+---
+
+En course, le pilote et l'ingénieur se parlent à chaque tour.
+Pas une fois en fin de saison.
+
+En prospection, beaucoup d'équipes font l'inverse.
+
+Le SDR pose le RDV.
+Il envoie une invitation calendrier.
+Et l'AE découvre le prospect 5 minutes avant l'appel.
+
+Résultat : un R1 qui repart de zéro.
+Les questions que le prospect a déjà entendues.
+Et un « je ne pense pas qu'il était qualifié ».
+
+Le RDV n'était peut-être pas le problème.
+La passation, si.
+
+Ma note de passation tient en 5 lignes :
+→ Pourquoi il a accepté le RDV (avec ses mots)
+→ Le problème qu'il a cité, même à demi-mot
+→ Qui d'autre décide
+→ L'objection qu'il a soulevée, et ce qui l'a levée
+→ Ce qu'il ne faut surtout pas lui redire
+
+5 lignes. 2 minutes à écrire.
+Et l'AE arrive au R1 avec un tour d'avance.
+
+Une machine commerciale ne cale pas toujours au moteur.
+Souvent, elle cale entre deux pilotes.
+
+Head of SDR, CRO : vos SDR transmettent un contexte, ou juste un créneau ? 🏁
+
+[À VALIDER : la note en 5 lignes doit correspondre à ta vraie pratique ; sinon, ajuster les items.]
+
+---
+
+## 16/12 — M8 « Le contrôle technique avant 2027 » (nouveau, rédigé le 01/12)
+
+Angle : checklist de fin d'année pour une équipe SDR existante. Chiffres = uniquement ceux déjà vérifiés (capture Toussaint).
+
+---
+
+Avant de reprendre la route, on passe au contrôle technique.
+Avant 2027, ta machine commerciale aussi.
+
+5 points. Pas de jargon.
+
+1 : Le taux de décroché.
+Appels → décideurs en ligne.
+C'est ton ciblage et tes créneaux.
+
+2 : Le taux de RDV sur conversations.
+Décrochés → RDV.
+C'est ton discours.
+Exemple réel, en pleine Toussaint : 53 décrochés, 6 RDV. 11 %.
+
+3 : Le taux de présence au RDV.
+Un RDV posé qui n'a pas lieu, ce n'est pas un RDV.
+
+4 : Le délai de passation.
+Combien d'heures entre le RDV posé et la note transmise à l'AE ?
+
+5 : Les objections documentées.
+Combien sont écrites, testées, partagées ? Zéro, c'est un voyant rouge.
+
+Si tu ne mesures qu'un seul chiffre, c'est le nombre d'appels.
+C'est le compteur kilométrique. Il dit que la voiture a roulé.
+Pas qu'elle est en état de repartir.
+
+Mon taf, c'est de passer ce contrôle sur des machines qui roulent déjà.
+Et de les remettre sur la piste plus vite.
+
+Head of SDR, CRO : sur ces 5 points, combien sont au vert chez vous ? 🔧
+
+[Vérif : 6/53 = 11,3 % → arrondi 11 %.]
